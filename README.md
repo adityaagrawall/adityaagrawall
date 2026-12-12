@@ -153,7 +153,7 @@ Redis/BullMQ queue acknowledges with **202 in under 7 ms**; workers batch-insert
 
 <div align="center">
 
-### 📫 Let's build something!
+### 📫 Let's build something
 
 I'm open to **Forward Deployed Engineer, Full-Stack and Product-engineering** roles and internships.
 
